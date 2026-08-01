@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Steven Gaming</title>
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>🎮 Steven Gaming</h2>
+
+        <ul>
+
+            <li>
+                <a href="#inicio">Inicio</a>
+            </li>
+
+            <li>
+                <a href="#productos">Productos</a>
+            </li>
+
+            <li>
+                <a href="#contacto">Contacto</a>
+            </li>
+
+            <li>
+                <a href="#carrito">
+                    🛒 Carrito (<span id="contador-carrito">0</span>)
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <header id="inicio">
+
+        <h1>🎮 Steven Gaming</h1>
+
+        <p>
+            Tu lugar para encontrar los mejores productos gamer.
+        </p>
+
+    </header>
+
+    <main>
+        
+        <section>
+
+            <h2>Productos destacados</h2>
+
+            <div>
+                <img src="img/Mouse.webp" alt="Mouse Gamer">
+
+                <h3>🖱️ Mouse Gamer</h3>
+
+                <p>
+                    Mouse gamer de alta precisión para mejorar
+                    tu experiencia de juego.
+                </p>
+
+                <p>
+                    Precio: $80.000 COP
+                </p>
+
+                <button onclick="agregarAlCarrito('Mouse Gamer', 80000)">
+                    Comprar
+                </button>
+
+            </div>
+
+
+            <div>
+                <img src="img/Teclado.webp" alt="Teclado Gamer">
+
+                <h3>⌨️ Teclado Gamer</h3>
+
+                <p>
+                    Teclado diseñado para jugadores que buscan
+                    velocidad y comodidad.
+                </p>
+
+                <p>
+                    Precio: $150.000 COP
+                </p>
+
+                <button onclick="agregarAlCarrito('Teclado Gamer', 150000)">
+                    Comprar
+                </button>
+
+            </div>
+
+
+            <div>
+                <img src="img/Audifonos.webp" alt="audifonos Gamer">
+
+                <h3>🎧 Audífonos Gamer</h3>
+
+                <p>
+                    Disfruta de un sonido envolvente
+                    mientras juegas.
+                </p>
+
+                <p>
+                    Precio: $120.000 COP
+                </p>
+
+                <button onclick="agregarAlCarrito('Mouse Gamer', 120000)">
+                    Comprar
+                </button>
+
+            </div>
+
+</section>
+
+<section id="carrito">
+
+    <h2>🛒 Mi carrito</h2>
+
+    <div id="lista-carrito">
+
+        <p>
+            Tu carrito está vacío.
+        </p>
+
+    </div>
+
+    <h3>
+        Total: $<span id="total-carrito">0</span> COP
+    </h3>
+
+</section>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 Steven Gaming
+        </p>
+
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
